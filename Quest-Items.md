@@ -1,13 +1,9 @@
 -- NOTE: Contents adapted from Template 1.11 by Donald Tipton
 --
 --	Artifacts of power
-
-
 Shifters_Shirt         ,5,23
 --
-	
 --	Generic items
-
 --
 drug                   ,0,-1
 indulcet               ,0,0
